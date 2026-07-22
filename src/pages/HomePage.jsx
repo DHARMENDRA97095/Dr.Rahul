@@ -100,41 +100,24 @@ export default function HomePage({ setActivePage, onOpenBooking, onSimulateVideo
 
           </div>
 
-          {/* Right Image Container (Replaced card with Vet Image + Doctor Name Overlay) */}
-          <div className="lg:col-span-5 relative flex justify-center">
+          {/* Right Image Container (Full Image Display - No Cutoff) */}
+          <div className="lg:col-span-5 relative flex flex-col items-center justify-end">
             
-            <div className="relative w-full max-w-md group">
-              <div className="relative rounded-3xl overflow-hidden border-4 border-slate-700/80 shadow-2xl aspect-[4/5] glass-dark">
-                
-                {/* 2. यहाँ <img /> में imported image (rahulImg) pass की गई है */}
-                <img 
-                  src={rahulImg} 
-                  alt="Dr. Rahul Yadav - Veterinary Doctor" 
-                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
-                />
+            <div className="relative w-full max-w-md flex flex-col items-center group">
+              {/* Doctor Image with Auto Zoom In & Out Animation */}
+              <img 
+                src={rahulImg} 
+                alt="Dr. Rahul Yadav - Veterinary Doctor" 
+                className="w-full h-auto max-h-[520px] object-contain drop-shadow-2xl animate-auto-zoom"
+              />
 
-                {/* Dark Gradient Overlay for Name at Bottom */}
-                <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/20 to-transparent flex flex-col justify-end p-6">
-                  <div className="bg-slate-900/90 backdrop-blur-md p-4 rounded-2xl border border-slate-700/90 shadow-2xl space-y-1">
-                    <div className="flex items-center justify-between">
-                      <span className="bg-emerald-500 text-slate-950 font-black text-[10px] uppercase px-2.5 py-0.5 rounded-full tracking-wider">
-                        Chief Veterinary Specialist
-                      </span>
-                      <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping" title="Online Now"></span>
-                    </div>
-
-                    <h3 className="text-xl font-black text-white font-outfit">
-                      Dr. Rahul Yadav
-                    </h3>
-                    <p className="text-xs text-emerald-400 font-medium">
-                      B.V.Sc & A.H, M.V.Sc (Bovine & Small Animal Specialist)
-                    </p>
-                    <p className="text-[11px] text-slate-300 pt-1">
-                      Phone / WhatsApp: <strong className="text-white font-bold">+91 73210 22622</strong>
-                    </p>
-                  </div>
+              {/* Floating Pill Tag for Name (No Cutoff) */}
+              <div className="absolute bottom-2 bg-slate-900/90 backdrop-blur-md px-6 py-2.5 rounded-full border border-slate-700/60 shadow-2xl flex items-center gap-3">
+                <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping shrink-0"></span>
+                <div className="text-left">
+                  <h3 className="text-sm font-black text-white leading-tight font-outfit">Dr. Rahul Yadav</h3>
+                  <p className="text-[10px] text-emerald-400 font-bold mt-0.5">Senior Vet Specialist • +91 73210 22622</p>
                 </div>
-
               </div>
             </div>
 

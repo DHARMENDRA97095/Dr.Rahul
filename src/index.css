@@ -51,7 +51,7 @@ body {
   border: 1px solid rgba(51, 65, 85, 0.7);
 }
 
-/* Smooth Pulse & Float Animations */
+/* Smooth Pulse, Float & Auto Zoom Animations */
 @keyframes float {
   0%, 100% { transform: translateY(0px); }
   50% { transform: translateY(-10px); }
@@ -62,12 +62,21 @@ body {
   50% { box-shadow: 0 0 30px rgba(16, 185, 129, 0.8); }
 }
 
+@keyframes autoZoom {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.08); }
+}
+
 .animate-float {
   animation: float 4s ease-in-out infinite;
 }
 
 .animate-pulse-glow {
   animation: pulseGlow 2.5s infinite;
+}
+
+.animate-auto-zoom {
+  animation: autoZoom 5s ease-in-out infinite;
 }
 
 /* Custom Gradients */
