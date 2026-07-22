@@ -4,6 +4,10 @@ import SymptomChecker from '../components/SymptomChecker';
 import DoctorCard from '../components/DoctorCard';
 import { doctorsData } from '../data/doctorsData';
 import { servicesData } from '../data/servicesData';
+
+// 1. इमेज को यहाँ Import किया गया है (Fix for Vite / Vercel Build)
+import rahulImg from '../assets/rahul.png';
+
 import { 
   Video, 
   PhoneCall, 
@@ -101,8 +105,10 @@ export default function HomePage({ setActivePage, onOpenBooking, onSimulateVideo
             
             <div className="relative w-full max-w-md group">
               <div className="relative rounded-3xl overflow-hidden border-4 border-slate-700/80 shadow-2xl aspect-[4/5] glass-dark">
+                
+                {/* 2. यहाँ <img /> में imported image (rahulImg) pass की गई है */}
                 <img 
-                  src="src/assets/rahul.png" 
+                  src={rahulImg} 
                   alt="Dr. Rahul Yadav - Veterinary Doctor" 
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 />
