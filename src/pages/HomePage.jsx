@@ -72,7 +72,7 @@ export default function HomePage({ setActivePage, onOpenBooking, onSimulateVideo
               </button>
 
               <a
-                href="https://wa.me/917321022622?text=Hello%20DrPET%20Online!%20I%20want%20to%20consult%20a%20veterinary%20doctor."
+                href="https://wa.me/917321022622?text=Hello%20Dr%20RAHUL%20%YADAV%20%ji%20%!%20I%20want%20to%20consult%20a%20veterinary%20doctor."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-slate-900/90 hover:bg-slate-900 border border-emerald-500/40 text-white font-extrabold px-6 py-4 rounded-2xl transition flex items-center justify-center gap-3 text-sm shadow-md"
@@ -196,7 +196,7 @@ export default function HomePage({ setActivePage, onOpenBooking, onSimulateVideo
       <section className="bg-slate-900 text-white rounded-3xl p-8 sm:p-12 space-y-10 my-12 relative overflow-hidden">
         <div className="text-center space-y-3 max-w-2xl mx-auto">
           <span className="bg-emerald-500/20 text-emerald-300 text-xs font-extrabold px-3 py-1 rounded-full uppercase tracking-wider">
-            Why Choose DrPET Online?
+            Why Choose Dr. RAHUL YADAV JI?
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-white">
             Accessible & Stress-Free Vet Care for Every Animal
@@ -259,7 +259,7 @@ export default function HomePage({ setActivePage, onOpenBooking, onSimulateVideo
             Set Up Your Virtual Clinic & Expand Your Practice in 10 Minutes
           </h3>
           <p className="text-emerald-100 text-sm">
-            Join DrPET Online to offer tele-consultations to pet parents and dairy farmers nationwide.
+            Join Dr. RAHUL YADAV JI to offer tele-consultations to pet parents and dairy farmers nationwide.
           </p>
         </div>
 

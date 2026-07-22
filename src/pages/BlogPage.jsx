@@ -155,7 +155,7 @@ export default function BlogPage() {
               <div className="pt-6 border-t border-slate-200 flex justify-between items-center">
                 <span className="text-xs text-slate-500 flex items-center gap-1">
                   <Stethoscope className="w-4 h-4 text-emerald-600" />
-                  Reviewed by DrPET Medical Advisory
+                  Reviewed by Dr. RAHUL YADAV JI Medical Advisory
                 </span>
 
                 <button 

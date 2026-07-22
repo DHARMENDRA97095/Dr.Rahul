@@ -29,7 +29,7 @@ export default function ContactPage({ onOpenBooking }) {
     },
     {
       q: "Are the veterinary doctors certified?",
-      a: "Yes! Every doctor on DrPET Online holds an accredited B.V.Sc & A.H or M.V.Sc degree and is registered with State Veterinary Councils across India."
+      a: "Yes! Every doctor on Dr. RAHUL YADAV JI holds an accredited B.V.Sc & A.H or M.V.Sc degree and is registered with State Veterinary Councils across India."
     },
     {
       q: "Can I get an official prescription for buying animal medicines locally?",
@@ -44,7 +44,7 @@ export default function ContactPage({ onOpenBooking }) {
   const handleSubmit = (e) => {
     e.preventDefault();
 
-    const text = `Hello DrPET Online!
+    const text = `Hello Dr. RAHUL YADAV JI!
 
 *New General / Symptom Inquiry*
 👤 *Name:* ${formData.name}
@@ -109,7 +109,7 @@ export default function ContactPage({ onOpenBooking }) {
               </div>
               <div>
                 <h4 className="text-sm font-bold text-slate-900">Email Support</h4>
-                <p className="text-xs text-slate-600 mt-0.5">support@drpetonline.in</p>
+                <p className="text-xs text-slate-600 mt-0.5">support@drrahulyadavji.in</p>
                 <p className="text-xs text-slate-400">Response within 2 hours</p>
               </div>
             </div>

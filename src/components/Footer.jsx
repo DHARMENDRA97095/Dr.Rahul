@@ -23,7 +23,7 @@ export default function Footer({ setActivePage, onOpenBooking }) {
                 <Stethoscope className="w-6 h-6" />
               </div>
               <span className="text-2xl font-black text-white tracking-tight">
-                Dr.<span className="text-emerald-400"> RAHUL</span> Online
+                Dr.<span className="text-emerald-400"> RAHUL</span> YADAV JI
               </span>
             </div>
             
@@ -115,7 +115,7 @@ export default function Footer({ setActivePage, onOpenBooking }) {
 
               <div className="flex items-center gap-3 pt-2 border-t border-slate-800">
                 <Mail className="w-4 h-4 text-slate-400 shrink-0" />
-                <span className="text-xs text-slate-300">support@drpetonline.in</span>
+                <span className="text-xs text-slate-300">support@drrahulyadavji.in</span>
               </div>
 
               <button
@@ -131,7 +131,7 @@ export default function Footer({ setActivePage, onOpenBooking }) {
 
         {/* Bottom Bar */}
         <div className="pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-xs text-slate-500">
-          <p>© {new Date().getFullYear()} Dr. RAHUL Online. All rights reserved || DHARMENDAR KUMAR PRAJAPATI</p>
+          <p>© {new Date().getFullYear()} Dr. RAHUL YADAV JI. All rights reserved || DHARMENDAR KUMAR PRAJAPATI</p>
           <div className="flex items-center gap-6">
             <span className="hover:text-slate-400 cursor-pointer">Privacy Policy</span>
             <span className="hover:text-slate-400 cursor-pointer">Terms of Service</span>

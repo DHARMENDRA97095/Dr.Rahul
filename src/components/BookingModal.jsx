@@ -27,7 +27,7 @@ export default function BookingModal({ isOpen, onClose, initialAnimal = 'Cow', i
   const handleSubmit = (e) => {
     e.preventDefault();
 
-    const messageText = `Hello DrPET Online!
+    const messageText = `Hello Dr. RAHUL YADAV JI!
 
 *New Video Consultation Request*
 🐾 *Animal Type:* ${animal}

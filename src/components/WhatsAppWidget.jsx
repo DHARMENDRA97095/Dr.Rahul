@@ -3,7 +3,7 @@ import { MessageCircle } from 'lucide-react';
 
 export default function WhatsAppWidget() {
   const handleWhatsAppClick = () => {
-    window.open("https://wa.me/917321022622?text=Hello%20DrPET%20Online!%20I%20need%20veterinary%20advice%20for%20my%20animal.", "_blank");
+    window.open("https://wa.me/917321022622?text=Hello%20Dr%20RAHUL%20YADAV%20JI!%20I%20need%20veterinary%20advice%20for%20my%20animal.", "_blank");
   };
 
   return (

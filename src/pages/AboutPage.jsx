@@ -22,7 +22,7 @@ export default function AboutPage({ setActivePage, onOpenBooking }) {
       <div className="text-center space-y-4 max-w-3xl mx-auto">
         <div className="inline-flex items-center gap-2 bg-emerald-100 text-emerald-800 text-xs font-bold px-3 py-1 rounded-full border border-emerald-200">
           <Sparkles className="w-4 h-4 text-emerald-600" />
-          About DrPET Online
+          About Dr. RAHUL YADAV JI
         </div>
 
         <h1 className="text-4xl sm:text-5xl font-black text-slate-900 tracking-tight font-outfit">
@@ -30,7 +30,7 @@ export default function AboutPage({ setActivePage, onOpenBooking }) {
         </h1>
 
         <p className="text-slate-600 text-base sm:text-lg leading-relaxed">
-          DrPET Online is India's premier exclusive video consultation platform connecting cattle farmers and pet parents with certified veterinary doctors anytime, anywhere.
+          Dr. RAHUL YADAV JI is India's premier exclusive video consultation platform connecting cattle farmers and pet parents with certified veterinary doctors anytime, anywhere.
         </p>
       </div>
 
@@ -61,7 +61,7 @@ export default function AboutPage({ setActivePage, onOpenBooking }) {
           </h2>
 
           <p className="text-slate-600 leading-relaxed text-sm">
-            <strong>DrPET Online</strong> was established to solve the critical shortage of specialist veterinary advice in rural and semi-urban India. For dairy farmers with cows and buffaloes, transporting a sick animal to a distant clinic is often dangerous, expensive, and stressful.
+            <strong>Dr. RAHUL YADAV JI</strong> was established to solve the critical shortage of specialist veterinary advice in rural and semi-urban India. For dairy farmers with cows and buffaloes, transporting a sick animal to a distant clinic is often dangerous, expensive, and stressful.
           </p>
 
           <p className="text-slate-600 leading-relaxed text-sm">
@@ -74,7 +74,7 @@ export default function AboutPage({ setActivePage, onOpenBooking }) {
               Backed by Tertiary Care Pvt. Ltd.
             </h4>
             <p className="text-xs text-slate-600 leading-relaxed">
-              Following the widespread success of <strong>DrtoP Online</strong> in modern medicine, Tertiary Care Pvt. Ltd. launched <strong>DrPET Online</strong> to revolutionize animal healthcare and livestock yield management across India.
+              Following the widespread success of <strong>DrtoP Online</strong> in modern medicine, Tertiary Care Pvt. Ltd. launched <strong>Dr. RAHUL YADAV JI</strong> to revolutionize animal healthcare and livestock yield management across India.
             </p>
           </div>
         </div>
@@ -105,7 +105,7 @@ export default function AboutPage({ setActivePage, onOpenBooking }) {
       <div className="space-y-8">
         <div className="text-center max-w-2xl mx-auto space-y-2">
           <span className="text-xs font-extrabold uppercase tracking-widest text-emerald-700">Guiding Pillars</span>
-          <h2 className="text-3xl font-extrabold text-slate-900">What Drives DrPET Online</h2>
+          <h2 className="text-3xl font-extrabold text-slate-900">What Drives Dr. RAHUL YADAV JI</h2>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
